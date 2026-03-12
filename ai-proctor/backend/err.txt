@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Users\prasa\Desktop\New folder (2)\ai-proctor\backend\test_mp.py", line 6, in <module>
+    from mediapipe import python
+ImportError: cannot import name 'python' from 'mediapipe' (C:\Users\prasa\AppData\Roaming\Python\Python313\site-packages\mediapipe\__init__.py)
